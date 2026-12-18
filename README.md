@@ -1,6 +1,6 @@
 # Name This Creature
 
-[![make.fun bounty](https://make.fun/badge/u-jefflie-name-this-creature-cba84dc2.svg)](https://make.fun/competitions/u-jefflie-name-this-creature-cba84dc2)
+[![make.fun](https://make.fun/badge/u-jefflie-name-this-creature-cba84dc2.svg)](https://make.fun/bounty/u-jefflie-name-this-creature-cba84dc2?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-name-this-creature-cba84dc2)
 [![rank](https://make.fun/badge/u-jefflie-name-this-creature-cba84dc2/janiyabautista613/name-creature-dec18/rank.svg)](https://make.fun/competitions/u-jefflie-name-this-creature-cba84dc2)
 [![reward](https://make.fun/badge/u-jefflie-name-this-creature-cba84dc2/janiyabautista613/name-creature-dec18/reward.svg)](https://make.fun/competitions/u-jefflie-name-this-creature-cba84dc2)
 
